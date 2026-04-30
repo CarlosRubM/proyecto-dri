@@ -1,0 +1,39 @@
+{
+  "devices": [
+    {
+      "device_id": "esp32-clima",
+      "entity_name": "MuseoClima001",
+      "entity_type": "ObraDeArte",
+      "transport": "MQTT",
+      "protocol": "IoTA-JSON",
+      "attributes": [
+        { "object_id": "temperatura", "name": "temperatura", "type": "Number" },
+        { "object_id": "humedad", "name": "humedad", "type": "Number" },
+        { "object_id": "presion", "name": "presion", "type": "Number" },
+        { "object_id": "alertaclima", "name": "alertaClima", "type": "Boolean" }
+      ]
+    },
+    {
+      "device_id": "esp32-vib",
+      "entity_name": "MuseoVibracion001",
+      "entity_type": "ObraDeArte",
+      "transport": "MQTT",
+      "protocol": "IoTA-JSON",
+      "attributes": [
+        { "object_id": "delta", "name": "deltaVibracion", "type": "Number" },
+        { "object_id": "alarmavibracion", "name": "alarmaVibracion", "type": "Boolean" }
+      ]
+    },
+    {
+      "device_id": "esp32-main",
+      "entity_name": "MuseoPrincipal001",
+      "entity_type": "ObraDeArte",
+      "transport": "MQTT",
+      "protocol": "IoTA-JSON",
+      "attributes": [
+        { "object_id": "estado", "name": "estadoAlarma", "type": "Text" },
+        { "object_id": "tipo", "name": "tipoAlerta", "type": "Text" }
+      ]
+    }
+  ]
+}
